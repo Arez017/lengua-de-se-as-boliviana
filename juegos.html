@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juegos de señas y braille</title>
+  <meta name="description" content="Siete juegos para practicar Lengua de Señas Boliviana y braille: memoria, deletreo, contrarreloj, cámara y más.">
+  <meta name="theme-color" content="#dbe5ff">
+  <meta property="og:title" content="Juegos de señas y braille">
+  <meta property="og:description" content="Siete juegos para practicar Lengua de Señas Boliviana y braille: memoria, deletreo, contrarreloj, cámara y más.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arez017.github.io/lengua-de-se-as-boliviana/juegos.html">
+  <meta property="og:image" content="https://arez017.github.io/lengua-de-se-as-boliviana/img/compartir.png">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="caja">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="50" height="50"><span>Aprendiendo<br>con las Manos</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="que-es-lsb.html">La LSB</a></li>
+        <li><a href="aprendizaje.html">Señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="juegos.html" aria-current="page">Juegos</a></li>
+        <li><a href="evaluacion.html">Evaluación</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cabeza-pagina"><div class="caja"><h1>Juegos</h1><p>Siete formas de practicar. Tus récords se guardan solo en este navegador.</p></div></section>
+<section class="bloque" style="padding-top:36px"><div class="caja">
+  <ul class="elegir"><li><button type="button" data-juego="quees" aria-pressed="false"><b>¿Qué dice Illa?</b>Mira la seña y elige su significado.</button></li><li><button type="button" data-juego="cual" aria-pressed="false"><b>¿Cuál es la seña?</b>Lee la palabra y toca la animación.</button></li><li><button type="button" data-juego="memoria" aria-pressed="false"><b>Memoria</b>Une cada seña con su palabra.</button></li><li><button type="button" data-juego="deletreo" aria-pressed="false"><b>Deletreo</b>La mano deletrea y tú escribes.</button></li><li><button type="button" data-juego="contrarreloj" aria-pressed="false"><b>Contrarreloj</b>Sesenta segundos sin parar.</button></li><li><button type="button" data-juego="braille" aria-pressed="false"><b>Arma la letra en braille</b>Toca los puntos correctos.</button></li><li><button type="button" data-juego="camara" aria-pressed="false"><b>Practica con tu cámara</b>Imita la seña frente a la pantalla.</button></li></ul>
+  <div class="juego" id="juego"></div>
+</div></section>
+</main>
+
+<footer class="pie">
+  <div class="caja">
+    <div>
+      <h2>Aprendiendo con las Manos</h2>
+      <p>Señas bolivianas y braille, gratis y de uso libre. Úsalo en tu casa, tu aula o tu propia página.</p>
+      <p>Hecho en Bolivia por ArezDev.</p>
+    </div>
+    <div>
+      <h2>Aprender</h2>
+      <ul>
+        <li><a href="aprendizaje.html">Catálogo de señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="imprimir.html">Lámina para imprimir</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>El proyecto</h2>
+      <ul>
+        <li><a href="uso-libre.html">Uso libre y créditos</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana">Código en GitHub</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana/issues">Corregir una seña</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="js/braille.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/poses.js"></script>
+<script src="js/senas-data.js"></script>
+<script src="js/reproductor.js"></script>
+<script src="js/main.js"></script>
+<script src="js/juegos.js"></script>
+</body>
+</html>

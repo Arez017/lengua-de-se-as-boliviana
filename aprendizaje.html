@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de señas bolivianas animadas</title>
+  <meta name="description" content="Alfabeto, números, saludos, días, colores, familia, frases y expresiones en Lengua de Señas Boliviana, con animaciones que puedes girar y ver en cámara lenta.">
+  <meta name="theme-color" content="#dbe5ff">
+  <meta property="og:title" content="Catálogo de señas bolivianas animadas">
+  <meta property="og:description" content="Alfabeto, números, saludos, días, colores, familia, frases y expresiones en Lengua de Señas Boliviana, con animaciones que puedes girar y ver en cámara lenta.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arez017.github.io/lengua-de-se-as-boliviana/aprendizaje.html">
+  <meta property="og:image" content="https://arez017.github.io/lengua-de-se-as-boliviana/img/compartir.png">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="caja">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="50" height="50"><span>Aprendiendo<br>con las Manos</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="que-es-lsb.html">La LSB</a></li>
+        <li><a href="aprendizaje.html" aria-current="page">Señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="evaluacion.html">Evaluación</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cabeza-pagina"><div class="caja dos">
+  <div><h1>Catálogo de señas</h1><p>Toca una seña para verla en grande, girarla y ponerla en cámara lenta.</p></div>
+  <div>
+    <label for="busca"><strong>Buscar una seña</strong></label>
+    <input class="campo" id="busca" type="search" placeholder="Por ejemplo: gracias" autocomplete="off" style="margin-top:8px">
+    <div class="avance"><progress id="barra-avance" value="0" max="100" aria-label="Señas aprendidas"></progress><span id="cuantas"></span></div>
+  </div>
+</div></section>
+
+<div class="caja" id="ancla">
+  <div class="filtros"><div class="grupos" id="grupos"></div></div>
+  <h2 id="titulo-cat" style="margin-top:28px" aria-live="polite"></h2>
+  <noscript><p>Las animaciones necesitan JavaScript. Actívalo en tu navegador para verlas.</p></noscript>
+  <div id="catalogo" class="rejilla"></div>
+  <div class="leccion" id="leccion"></div>
+  <div class="aviso"><p><strong>Las animaciones son una guía.</strong> Las hicimos con código y todavía falta que las revise una persona sorda o un intérprete de LSB. Compáralas con las lecciones en video y, si puedes, practica con la comunidad sorda. Las señas también cambian de una región a otra.</p></div>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="caja">
+    <div>
+      <h2>Aprendiendo con las Manos</h2>
+      <p>Señas bolivianas y braille, gratis y de uso libre. Úsalo en tu casa, tu aula o tu propia página.</p>
+      <p>Hecho en Bolivia por ArezDev.</p>
+    </div>
+    <div>
+      <h2>Aprender</h2>
+      <ul>
+        <li><a href="aprendizaje.html">Catálogo de señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="imprimir.html">Lámina para imprimir</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>El proyecto</h2>
+      <ul>
+        <li><a href="uso-libre.html">Uso libre y créditos</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana">Código en GitHub</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana/issues">Corregir una seña</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="js/braille.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/poses.js"></script>
+<script src="js/senas-data.js"></script>
+<script src="js/reproductor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

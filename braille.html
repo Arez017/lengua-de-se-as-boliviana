@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Braille en español: alfabeto, traductor y teclado</title>
+  <meta name="description" content="Aprende braille en español desde cero: la celda de seis puntos, el alfabeto, los números, un traductor y un teclado para practicar.">
+  <meta name="theme-color" content="#dbe5ff">
+  <meta property="og:title" content="Braille en español: alfabeto, traductor y teclado">
+  <meta property="og:description" content="Aprende braille en español desde cero: la celda de seis puntos, el alfabeto, los números, un traductor y un teclado para practicar.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arez017.github.io/lengua-de-se-as-boliviana/braille.html">
+  <meta property="og:image" content="https://arez017.github.io/lengua-de-se-as-boliviana/img/compartir.png">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="caja">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="50" height="50"><span>Aprendiendo<br>con las Manos</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="que-es-lsb.html">La LSB</a></li>
+        <li><a href="aprendizaje.html">Señas</a></li>
+        <li><a href="braille.html" aria-current="page">Braille</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="evaluacion.html">Evaluación</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="cabeza-pagina"><div class="caja"><h1>Braille: leer con los dedos</h1><p>Seis puntos alcanzan para escribir todo el español.</p></div></section>
+
+<section class="bloque"><div class="caja">
+  <h2>La celda</h2>
+  <p>Piensa en una caja de media docena de huevos, parada: dos columnas y tres filas. Según qué huecos llenes, sale una letra distinta. Toca los puntos y mira qué se forma.</p>
+  <div class="taller" style="margin-top:26px">
+    <div class="puntos" id="celda-viva" role="group" aria-label="Celda braille"></div>
+    <div><p class="resultado" id="celda-dice" aria-live="polite"></p>
+      <div class="fila"><button class="boton claro" type="button" id="celda-azar">Otra letra al azar</button><button class="boton claro" type="button" id="celda-borra">Vaciar la celda</button></div></div>
+  </div>
+</div></section>
+
+<section class="bloque"><div class="caja">
+  <h2>El alfabeto tiene un truco</h2>
+  <p>No memorices todas las letras por separado: aprende las diez primeras y las demás salen de ellas.</p>
+  <div style="margin-top:28px">
+    <div class="serie"><h3>Primero, de la a a la j</h3><p>Solo usan los cuatro puntos de arriba.</p><ul class="alfa" id="serie1"></ul></div>
+    <div class="serie"><h3>De la k a la t: las mismas más el punto 3</h3><p>La k es la a con el punto 3; la l es la b con el punto 3, y así sigue.</p><ul class="alfa" id="serie2"></ul></div>
+    <div class="serie"><h3>u, v, x, y, z: las mismas más los puntos 3 y 6</h3><p>Vuelven a salir de la a, b, c, d y e.</p><ul class="alfa" id="serie3"></ul></div>
+    <div class="serie"><h3>Las que van aparte</h3><p>La w, la ñ y las vocales con tilde tienen su propio signo.</p><ul class="alfa" id="serie4"></ul></div>
+  </div>
+</div></section>
+
+<section class="bloque"><div class="caja">
+  <h2>Números y signos</h2>
+  <p>Los números usan las letras de la a a la j con un aviso adelante: el signo de número. Es como una señal de tránsito que dice «lo que sigue es un número».</p>
+  <ul class="alfa" id="numeros-b" style="margin:24px 0 32px"></ul>
+  <p>La mayúscula también lleva aviso: un signo delante de la letra.</p>
+  <ul class="alfa" id="signos" style="margin-top:24px"></ul>
+</div></section>
+
+<section class="franja" id="traductor"><div class="caja">
+  <h2>Traductor a braille</h2>
+  <div class="dos" style="align-items:start">
+    <div>
+      <label for="t-texto"><strong>Tu texto</strong></label>
+      <textarea class="campo" id="t-texto" rows="4" maxlength="400" style="margin:8px 0 14px">Hola, Bolivia 2026</textarea>
+      <label class="fila" style="margin-bottom:16px;flex-wrap:nowrap;align-items:flex-start"><input type="checkbox" id="t-espejo" style="width:24px;height:24px;flex:none;margin-top:2px"> <span>Ver en espejo, para escribir con regleta y punzón (se perfora de derecha a izquierda)</span></label>
+      <label for="t-uni"><strong>Braille para copiar</strong></label>
+      <textarea class="campo" id="t-uni" rows="2" readonly style="margin:8px 0 12px;font-size:1.5rem;font-family:'Segoe UI Symbol','Apple Symbols','DejaVu Sans',sans-serif"></textarea>
+      <div class="fila"><button class="boton" type="button" id="t-copia">Copiar braille</button><button class="boton claro" type="button" onclick="print()">Imprimir</button></div>
+      <p class="nota" id="t-falta" role="status" style="margin-top:12px" hidden></p>
+    </div>
+    <div class="hoja" id="t-hoja" aria-hidden="true"></div>
+  </div>
+  <p class="nota" style="margin-top:24px">Es braille integral, letra por letra. Para carteles, medicinas o documentos importantes, pide que lo revise una persona que lea braille.</p>
+</div></section>
+
+<section class="bloque"><div class="caja">
+  <h2>Escribe como en una máquina braille</h2>
+  <p>En la máquina Perkins se aprietan todos los puntos de la letra <strong>al mismo tiempo</strong>, como un acorde de piano. En tu teclado usa F, D, S para los puntos 1, 2, 3 y J, K, L para los puntos 4, 5, 6. En el celular, toca los puntos y luego «Escribir letra».</p>
+  <div class="escrito" id="escrito"></div><p class="nota" id="t-aviso" role="status">Toca una tecla del teclado de abajo para empezar.</p>
+  <div class="teclas" id="teclas" role="group" aria-label="Teclado braille"><button class="tecla" type="button" data-p="3">3<small>S</small></button><button class="tecla" type="button" data-p="2">2<small>D</small></button><button class="tecla" type="button" data-p="1">1<small>F</small></button><button class="tecla" type="button" id="t-espacio">Espacio</button><button class="tecla" type="button" data-p="4">4<small>J</small></button><button class="tecla" type="button" data-p="5">5<small>K</small></button><button class="tecla" type="button" data-p="6">6<small>L</small></button></div>
+  <div class="fila" style="margin-top:16px"><button class="boton" type="button" id="t-escribir">Escribir letra</button><button class="boton claro" type="button" id="t-borra">Borrar</button></div>
+</div></section>
+
+<section class="franja"><div class="caja dos" style="align-items:start">
+  <div>
+    <h2>Para tocarlo de verdad</h2>
+    <p>En la pantalla el braille se ve, pero no se siente. Estas ideas baratas ayudan a practicar con los dedos:</p>
+    <ul>
+      <li>Una caja de media docena de huevos y seis pelotitas: es una celda gigante.</li>
+      <li>Gotas de silicona o pegamento seco sobre la <a href="imprimir.html">lámina impresa</a>.</li>
+      <li>Regleta, punzón y cartulina gruesa. Se escribe por detrás, por eso va en espejo.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Braille en Bolivia</h2>
+    <p>El Instituto Boliviano de la Ceguera (IBC) fue creado por la ley del 22 de enero de 1957. Produce libros en braille y en audio, y acompaña la rehabilitación de personas ciegas y con baja visión en todo el país.</p>
+    <p>El sistema lo inventó Louis Braille, un joven francés ciego, en la década de 1820.</p>
+    <a class="boton claro" href="juegos.html#braille">Practicar con el juego</a>
+  </div>
+</div>
+<div class="caja" style="margin-top:36px"><h3>Fuentes</h3><ul class="fuentes" style="margin:0">
+  <li><a href="https://once.es/servicios-sociales/braille/documentos-tecnicos/documentos-tecnicos-relacionados-con-el-braille/documentos/b2-signografia-basica-lenguas-cooficiales">Signografía básica, documento técnico B 2</a> (Comisión Braille Española, ONCE)</li>
+  <li><a href="https://www.lexivox.org//norms/BO-L-19570122-2.html">Ley del 22 de enero de 1957</a> (Lexivox)</li></ul></div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="caja">
+    <div>
+      <h2>Aprendiendo con las Manos</h2>
+      <p>Señas bolivianas y braille, gratis y de uso libre. Úsalo en tu casa, tu aula o tu propia página.</p>
+      <p>Hecho en Bolivia por ArezDev.</p>
+    </div>
+    <div>
+      <h2>Aprender</h2>
+      <ul>
+        <li><a href="aprendizaje.html">Catálogo de señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="imprimir.html">Lámina para imprimir</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>El proyecto</h2>
+      <ul>
+        <li><a href="uso-libre.html">Uso libre y créditos</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana">Código en GitHub</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana/issues">Corregir una seña</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="js/braille.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/poses.js"></script>
+<script src="js/senas-data.js"></script>
+<script src="js/reproductor.js"></script>
+<script src="js/main.js"></script>
+<script src="js/braille-pagina.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprendiendo con las Manos: señas bolivianas y braille</title>
+  <meta name="description" content="Aprende Lengua de Señas Boliviana y braille con animaciones, juegos y un traductor. Gratis y de uso libre.">
+  <meta name="theme-color" content="#dbe5ff">
+  <meta property="og:title" content="Aprendiendo con las Manos: señas bolivianas y braille">
+  <meta property="og:description" content="Aprende Lengua de Señas Boliviana y braille con animaciones, juegos y un traductor. Gratis y de uso libre.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arez017.github.io/lengua-de-se-as-boliviana/">
+  <meta property="og:image" content="https://arez017.github.io/lengua-de-se-as-boliviana/img/compartir.png">
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <div class="caja">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="" width="50" height="50"><span>Aprendiendo<br>con las Manos</span></a>
+    <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="que-es-lsb.html">La LSB</a></li>
+        <li><a href="aprendizaje.html">Señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="juegos.html">Juegos</a></li>
+        <li><a href="evaluacion.html">Evaluación</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="portada">
+  <div class="caja" data-deletreador>
+    <div>
+      <h1>Aprende señas y braille con tus manos</h1>
+      <p>Illa te enseña la Lengua de Señas Boliviana con animaciones que puedes girar, pausar y ver en cámara lenta. Y cada letra, también en braille.</p>
+      <form class="prueba">
+        <label for="nombre">Escribe tu nombre y mira cómo se deletrea</label>
+        <div class="fila">
+          <input class="campo" id="nombre" value="Bolivia" maxlength="18" autocomplete="off" spellcheck="false">
+          <button class="boton">Deletrear</button>
+        </div>
+      </form>
+      <div class="fila"><a class="boton claro" href="aprendizaje.html">Ver las señas</a><a class="boton claro" href="braille.html">Ver el braille</a></div>
+    </div>
+    <div class="demo">
+      <canvas></canvas>
+      <div class="demo-pie"><div class="tira" aria-live="off"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="caja">
+    <h2>Dos formas de hablar con las manos</h2>
+    <p>Una se ve y la otra se toca. Empieza por la que quieras.</p>
+    <div class="camino">
+      <a class="camino-senas" href="aprendizaje.html">
+        <canvas data-sena="saludos:Hola" aria-hidden="true"></canvas>
+        <h3>Señas</h3>
+        <p>Más de cien señas animadas: alfabeto, números, saludos, familia, colores, días y frases.</p>
+        <span class="ir">Ir al catálogo</span>
+      </a>
+      <a class="camino-braille" href="braille.html">
+        <div class="relieve" data-braille="manos"></div>
+        <h3>Braille</h3>
+        <p>Entiende la celda de seis puntos, traduce textos y escribe con un teclado braille.</p>
+        <span class="ir">Ir al braille</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="franja">
+  <div class="caja dos">
+    <div>
+      <h2>Nuestro objetivo</h2>
+      <p>Que cualquier persona en Bolivia pueda dar el primer paso para comunicarse con una persona sorda o ciega, sin pagar y sin pedir permiso.</p>
+      <p>Por eso el proyecto es de uso libre: puedes copiarlo, cambiarlo, traducirlo, imprimirlo y llevarlo a tu colegio. Solo te pedimos que menciones de dónde salió.</p>
+      <a class="boton" href="uso-libre.html">Cómo puedes usarlo</a>
+    </div>
+    <div class="escenario"><canvas data-sena="familia:Familia"></canvas></div>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="caja dos">
+    <div class="escenario"><canvas data-sena="saludos:¿Cómo estás?"></canvas></div>
+    <div>
+      <h2>La LSB ya es idioma oficial</h2>
+      <p>Desde el 31 de octubre de 2025, la Ley 1658 reconoce a la Lengua de Señas Boliviana como idioma oficial de las personas sordas. El 24 de septiembre es su día nacional.</p>
+      <p>Aprenderla ya no es solo un gesto amable: es aprender uno de los idiomas de tu país.</p>
+      <a class="boton claro" href="que-es-lsb.html">Conocer la LSB</a>
+    </div>
+  </div>
+</section>
+
+<section class="bloque">
+  <div class="caja">
+    <h2>Practica jugando</h2>
+    <ul class="enlaces">
+      <li><a href="juegos.html#quees">¿Qué dice Illa?</a><p>Mira la seña y elige su significado.</p></li>
+      <li><a href="juegos.html#deletreo">¿Qué palabra deletrea la mano?</a><p>Lee letra por letra y escribe la palabra.</p></li>
+      <li><a href="juegos.html#braille">Arma la letra en braille</a><p>Toca los puntos correctos de la celda.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="caja">
+    <div>
+      <h2>Aprendiendo con las Manos</h2>
+      <p>Señas bolivianas y braille, gratis y de uso libre. Úsalo en tu casa, tu aula o tu propia página.</p>
+      <p>Hecho en Bolivia por ArezDev.</p>
+    </div>
+    <div>
+      <h2>Aprender</h2>
+      <ul>
+        <li><a href="aprendizaje.html">Catálogo de señas</a></li>
+        <li><a href="braille.html">Braille</a></li>
+        <li><a href="imprimir.html">Lámina para imprimir</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>El proyecto</h2>
+      <ul>
+        <li><a href="uso-libre.html">Uso libre y créditos</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana">Código en GitHub</a></li>
+        <li><a href="https://github.com/arez017/lengua-de-se-as-boliviana/issues">Corregir una seña</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="js/braille.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/poses.js"></script>
+<script src="js/senas-data.js"></script>
+<script src="js/reproductor.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
